@@ -1,0 +1,11 @@
+data:
+  raw_data_path: "data/arxiv-metadata-oai-snapshot.json"
+  index_path: "data/papers.index"
+  meta_path: "data/papers.parquet"
+  columns: ["id", "authors", "title", "doi", "categories", "abstract"] 
+preprocessing:
+  batch_size_cpu: 10000
+  batch_size_gpu: 64
+
+  embedding_dim: 1024
+  max_papers: 5000
