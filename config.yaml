@@ -3,6 +3,8 @@ data:
   index_path: "data/papers.index"
   meta_path: "data/papers.parquet"
   columns: ["id", "authors", "title", "doi", "categories", "abstract"] 
+  ratings_path: data/ratings.json
+
 preprocessing:
   batch_size_cpu: 10000
   batch_size_gpu: 64
