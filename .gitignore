@@ -28,3 +28,4 @@ data/
 
 # Logs
 *.log
+OOM_CRASH_INVESTIGATION.md
