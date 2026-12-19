@@ -1,13 +1,15 @@
 data:
   raw_data_path: "data/arxiv-metadata-oai-snapshot.json"
-  index_path: "data/papers.index"
+  index_path: "data/papers_ivfsq8.index"
   meta_path: "data/papers.parquet"
-  columns: ["id", "authors", "title", "doi", "categories", "abstract"] 
+  columns: ["id", "authors", "title", "doi", "categories", "abstract"]
   ratings_path: data/ratings.json
+
+search:
+  nprobe: 64
 
 preprocessing:
   batch_size_cpu: 10000
   batch_size_gpu: 64
-
   embedding_dim: 1024
-  max_papers: 5000
+  max_papers: null

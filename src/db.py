@@ -8,7 +8,11 @@ from src.utils import load_config
 
 @cache
 def load_index() -> faiss.Index:
-    return faiss.read_index(load_config()["data"]["index_path"])
+    config = load_config()
+    index = faiss.read_index(config["data"]["index_path"], faiss.IO_FLAG_READ_ONLY)
+    index.nprobe = config["search"]["nprobe"]
+    index.make_direct_map()
+    return index
 
 @cache
 def load_meta() -> pd.DataFrame:
