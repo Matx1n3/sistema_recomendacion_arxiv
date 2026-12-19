@@ -13,3 +13,5 @@ preprocessing:
   batch_size_gpu: 64
   embedding_dim: 1024
   max_papers: null
+  nlist: 2048
+  train_size: 200000
