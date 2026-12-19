@@ -19,6 +19,10 @@ data/
 .vscode/
 .idea/
 
+# Claude Code tooling (local-only)
+.agents/
+.claude/
+
 # OS
 .DS_Store
 
